@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Gefor — сайти, веб-застосунки та ігри</title>
+<meta name="claude:search" content="Односторінкове портфоліо студії, яка робить сайти, веб-застосунки та ігри. Містить послуги, добірку проєктів, етапи роботи та контакти. Темний неоновий стиль із градієнтами, схожий на сайти креативних діджитал-агенцій.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#f6f5fb;--surface:#ffffff;--text:#16151d;--muted:#5d5a70;--line:#e2e0ee;
+  --a:#6d4cff;--b:#00b8d9;--c:#ff4d8d;--glow:.25;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0c0b14;--surface:#15131f;--text:#f2f0ff;--muted:#a19dbb;--line:#272437;
+    --a:#8a6dff;--b:#22d3ee;--c:#ff6aa2;--glow:.45;color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0c0b14;--surface:#15131f;--text:#f2f0ff;--muted:#a19dbb;--line:#272437;
+  --a:#8a6dff;--b:#22d3ee;--c:#ff6aa2;--glow:.45;color-scheme:dark;
+}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--text);font-family:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.grad{background:linear-gradient(110deg,var(--a),var(--b) 55%,var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 75%,transparent);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:62px}
+.logo{font-weight:800;font-size:19px;letter-spacing:-.02em}
+nav ul{display:flex;gap:22px;list-style:none;padding:0;font-size:14px;color:var(--muted);font-weight:500}
+nav ul a:hover{color:var(--text)}
+@media(max-width:620px){nav ul{display:none}}
+.hero{position:relative;padding:88px 0 72px;text-align:center;overflow:hidden}
+.orb{position:absolute;border-radius:50%;filter:blur(70px);opacity:var(--glow);animation:float 12s ease-in-out infinite;z-index:0}
+.o1{width:320px;height:320px;background:var(--a);top:-80px;left:-60px}
+.o2{width:280px;height:280px;background:var(--b);top:40px;right:-70px;animation-delay:-4s}
+.o3{width:240px;height:240px;background:var(--c);bottom:-90px;left:38%;animation-delay:-8s}
+@keyframes float{50%{transform:translate(30px,-26px) scale(1.1)}}
+@media(prefers-reduced-motion:reduce){.orb{animation:none}html{scroll-behavior:auto}}
+.hero .wrap{position:relative;z-index:1}
+.tag{display:inline-block;padding:6px 14px;border:1px solid var(--line);border-radius:99px;background:var(--surface);font-size:13px;color:var(--muted);margin-bottom:22px}
+h1{font-size:clamp(38px,8vw,76px);line-height:1.05;letter-spacing:-.035em;font-weight:800}
+.lead{max-width:600px;margin:22px auto 32px;color:var(--muted);font-size:clamp(16px,2.4vw,19px)}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{padding:14px 26px;border-radius:14px;font-weight:700;font-size:15px;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.pri{background:linear-gradient(110deg,var(--a),var(--c));color:#fff;box-shadow:0 10px 30px -10px var(--a)}
+.sec{border:1px solid var(--line);background:var(--surface)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:640px;margin:52px auto 0}
+.stats div{padding:16px 8px;border:1px solid var(--line);background:var(--surface);border-radius:16px}
+.stats b{display:block;font-size:clamp(24px,5vw,34px);font-weight:800}
+.stats span{font-size:13px;color:var(--muted)}
+section{padding:72px 0}
+h2{font-size:clamp(28px,5vw,42px);letter-spacing:-.03em;line-height:1.15;margin-bottom:10px}
+.sub{color:var(--muted);max-width:560px;margin-bottom:38px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{padding:26px;border:1px solid var(--line);background:var(--surface);border-radius:22px;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-5px);border-color:var(--a)}
+.ico{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-size:24px;margin-bottom:16px;background:linear-gradient(135deg,color-mix(in srgb,var(--a) 22%,transparent),color-mix(in srgb,var(--b) 22%,transparent))}
+.card h3{font-size:19px;margin-bottom:6px}
+.card p{color:var(--muted);font-size:15px}
+.work{padding:0;overflow:hidden}
+.thumb{height:190px;display:grid;place-items:center;font-size:54px;position:relative}
+.t1{background:linear-gradient(135deg,#6d4cff,#00b8d9)}
+.t2{background:linear-gradient(135deg,#ff4d8d,#ffb347)}
+.t3{background:linear-gradient(135deg,#12c2a0,#2b6cff)}
+.t4{background:linear-gradient(135deg,#8a2be2,#ff4d8d)}
+.work .in{padding:22px 24px 26px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.chips i{font-style:normal;font-size:12px;padding:4px 10px;border-radius:99px;border:1px solid var(--line);color:var(--muted)}
+.steps{counter-reset:s}
+.step{position:relative;padding-top:54px}
+.step::before{counter-increment:s;content:"0" counter(s);position:absolute;top:20px;left:26px;font-weight:800;font-size:26px;background:linear-gradient(110deg,var(--a),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+.cta{text-align:center;padding:56px 24px;border-radius:28px;border:1px solid var(--line);background:linear-gradient(135deg,color-mix(in srgb,var(--a) 16%,var(--surface)),color-mix(in srgb,var(--c) 14%,var(--surface)))}
+.cta p{color:var(--muted);margin:10px auto 28px;max-width:480px}
+footer{padding:34px 0 40px;text-align:center;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#top">Ge<span class="grad">for</span></a>
+  <ul><li><a href="#services">Послуги</a></li><li><a href="#work">Проєкти</a></li><li><a href="#process">Процес</a></li><li><a href="#contact">Контакти</a></li></ul>
+  <a class="btn pri" style="padding:9px 18px;font-size:14px" href="#contact">Обговорити</a>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+  <div class="wrap">
+    <span class="tag">✨ Студія веброзробки та ігор</span>
+    <h1>Створюємо сайти й ігри, які <span class="grad">запам’ятовуються</span></h1>
+    <p class="lead">Від лендінгу до складного вебзастосунку та браузерної гри — проєктуємо, дизайнимо й запускаємо цифрові продукти під ключ.</p>
+    <div class="btns"><a class="btn pri" href="#work">Дивитись проєкти</a><a class="btn sec" href="#contact">Написати нам</a></div>
+    <div class="stats">
+      <div><b class="grad">40+</b><span>проєктів</span></div>
+      <div><b class="grad">5</b><span>років досвіду</span></div>
+      <div><b class="grad">100%</b><span>дедлайнів</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="services"><div class="wrap">
+  <h2>Що ми <span class="grad">робимо</span></h2>
+  <p class="sub">Повний цикл: ідея, дизайн, розробка, запуск і підтримка.</p>
+  <div class="grid">
+    <div class="card"><div class="ico">🌐</div><h3>Сайти та лендінги</h3><p>Швидкі, адаптивні сайти для бізнесу, які виглядають дорого й приводять клієнтів.</p></div>
+    <div class="card"><div class="ico">⚙️</div><h3>Вебзастосунки</h3><p>Кабінети, дашборди, сервіси та інтернет-магазини з продуманою логікою.</p></div>
+    <div class="card"><div class="ico">🎮</div><h3>Ігри</h3><p>Браузерні та мобільні ігри: від казуальних головоломок до повноцінних 2D/3D проєктів.</p></div>
+    <div class="card"><div class="ico">🎨</div><h3>UI/UX дизайн</h3><p>Інтерфейси, які зручно використовувати та приємно дивитись.</p></div>
+  </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <h2>Обрані <span class="grad">проєкти</span></h2>
+  <p class="sub">Кілька робіт, якими ми пишаємось.</p>
+  <div class="grid">
+    <div class="card work"><div class="thumb t1">🛍️</div><div class="in"><h3>NovaShop</h3><p>Інтернет-магазин електроніки з миттєвим пошуком і швидким оформленням замовлення.</p><div class="chips"><i>Сайт</i><i>E-commerce</i><i>React</i></div></div></div>
+    <div class="card work"><div class="thumb t2">🚀</div><div class="in"><h3>Star Runner</h3><p>Динамічна браузерна гра-раннер з рейтингом гравців і щоденними викликами.</p><div class="chips"><i>Гра</i><i>Canvas</i><i>JavaScript</i></div></div></div>
+    <div class="card work"><div class="thumb t3">📊</div><div class="in"><h3>FlowBoard</h3><p>Панель аналітики для команд: звіти, графіки та сповіщення в реальному часі.</p><div class="chips"><i>Вебзастосунок</i><i>Дашборд</i><i>Node.js</i></div></div></div>
+    <div class="card work"><div class="thumb t4">🏰</div><div class="in"><h3>Realm of Dice</h3><p>Покрокова настільна гра онлайн з мультиплеєром та яскравою анімацією.</p><div class="chips"><i>Гра</i><i>Multiplayer</i><i>WebSocket</i></div></div></div>
+  </div>
+</div></section>
+
+<section id="process"><div class="wrap">
+  <h2>Як ми <span class="grad">працюємо</span></h2>
+  <p class="sub">Прозорий процес без сюрпризів.</p>
+  <div class="grid steps">
+    <div class="card step"><h3>Брифінг</h3><p>З’ясовуємо цілі, аудиторію та завдання проєкту.</p></div>
+    <div class="card step"><h3>Дизайн</h3><p>Малюємо прототипи й візуальний стиль, узгоджуємо з вами.</p></div>
+    <div class="card step"><h3>Розробка</h3><p>Пишемо чистий код та регулярно показуємо результат.</p></div>
+    <div class="card step"><h3>Запуск</h3><p>Тестуємо, публікуємо й підтримуємо після релізу.</p></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="cta">
+    <h2>Є ідея? <span class="grad">Втілимо її</span></h2>
+    <p>Розкажіть про проєкт — відповімо протягом доби та запропонуємо рішення.</p>
+    <div class="btns"><a class="btn pri" href="mailto:hello@pixelforge.studio">hello@pixelforge.studio</a><a class="btn sec" href="tel:+380961479505">📞 +380 96 147 95 05</a><a class="btn sec" href="https://t.me/KdBXQDoKi">✈️ @KdBXQDoKi</a></div>
+  </div>
+</div></section>
+
+<footer>© 2026 Gefor. Зроблено з ❤️ в Україні</footer>
+</body>
+</html>
